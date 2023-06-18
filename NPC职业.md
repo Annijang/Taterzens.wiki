@@ -10,10 +10,10 @@
 ```
 /npc edit professions list
 ```
-使用该指令可以将所有的职业都以列表的形式在聊天栏中显示，你可以点击聊天栏中的<span style="color:red">X</span>来删除该NPC的职业。
+使用该指令可以将所有的职业都以列表的形式在聊天栏中显示，你可以点击聊天栏中的 X 来删除该NPC的职业。
 
 ## 删除职业
-综上所述，你可以点击聊天栏中的职业列表右侧的<span style="color:red">X</span>来删除该职业，也可以使用以下指令：
+综上所述，你可以点击聊天栏中的职业列表右侧的 X 来删除该职业，也可以使用以下指令：
 ```
 /npc edit professions remove <职业id>
 ```
